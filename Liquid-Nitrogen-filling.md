@@ -1,4 +1,4 @@
-![cylinder top showing inlet, outlet and gauzes](https://lh3.googleusercontent.com/keep-bbsk/AFgXFlKHW2hAy_w3injMjVxvw9cH_kfTJogJjvvj_rFtgxk2e3gyKj-gDFhOker3oZDQFbX72VvnHZ48v8vkCKMlLYIAk-wlGiENMbHkDKbbNmBqByKCaPkRvg=s4160)
+![Image](https://lh3.googleusercontent.com/keep-bbsk/AFgXFlKHW2hAy_w3injMjVxvw9cH_kfTJogJjvvj_rFtgxk2e3gyKj-gDFhOker3oZDQFbX72VvnHZ48v8vkCKMlLYIAk-wlGiENMbHkDKbbNmBqByKCaPkRvg=s4160)
 
 
 Spanner
